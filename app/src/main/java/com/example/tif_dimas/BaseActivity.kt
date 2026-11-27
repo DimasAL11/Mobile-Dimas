@@ -10,6 +10,7 @@ import androidx.fragment.app.Fragment
 import com.example.tif_dimas.Home.HomeFragment
 import com.example.tif_dimas.Message.MassageFragment
 import com.example.tif_dimas.More.MoreFragment
+import com.example.tif_dimas.Note.NoteFragment
 import com.example.tif_dimas.databinding.ActivityBaseBinding
 
 
@@ -42,6 +43,11 @@ class BaseActivity : AppCompatActivity() {
 
                 R.id.more -> {
                     replaceFragment(MoreFragment())
+                    true
+                }
+
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
 
