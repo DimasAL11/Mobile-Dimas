@@ -19,6 +19,7 @@ import com.example.tif_dimas.Data.api.CatFactApiClient
 import com.example.tif_dimas.Data.api.PhotoApiClient
 import com.example.tif_dimas.Home.Pertemuan10.TenthActivity
 import com.example.tif_dimas.Home.Pertemuan11.EleventhActivity
+import com.example.tif_dimas.Home.Pertemuan14.FourteenthActivity
 import com.example.tif_dimas.Home.Pertemuan7.SeventhActivity
 import com.example.tif_dimas.Home.pertemuan4.FourthActivity
 import com.example.tif_dimas.Home.photo.PhotoAdapter
@@ -87,6 +88,9 @@ class HomeFragment : Fragment() {
         }
         binding.btnRefresh.setOnClickListener {
             loadCatFact()
+        }
+        binding.btntofourteen.setOnClickListener {
+            startActivity(Intent(requireContext(), FourteenthActivity::class.java))
         }
         loadPhoto()
         loadCatFact()

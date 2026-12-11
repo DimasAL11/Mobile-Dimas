@@ -127,6 +127,17 @@
                     app:layout_gravity="fill_horizontal"
                     app:layout_row="2" />
 
+                <Button
+                    android:id="@+id/btntofourteen"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:backgroundTint="@color/button_color"
+                    android:text="Halaman 14"
+                    app:layout_column="1"
+                    app:layout_columnWeight="1"
+                    app:layout_gravity="fill_horizontal"
+                    app:layout_row="2" />
+
             </androidx.gridlayout.widget.GridLayout>
 
             <TextView
